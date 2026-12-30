@@ -1,4 +1,4 @@
-# last updated 1798606502 (Wed Dec 30 04:55:02 2026 GMT)
+# last updated 1798635301 (Wed Dec 30 12:55:01 2026 GMT)
 # Know your network!  Please rigorously test all filters!
 ::/10
 40::/11
@@ -156953,7 +156953,11 @@
 2c0f:2184::/30
 2c0f:2188::/29
 2c0f:2190::/28
-2c0f:21a0::/27
+2c0f:21a1::/32
+2c0f:21a2::/31
+2c0f:21a4::/30
+2c0f:21a8::/29
+2c0f:21b0::/28
 2c0f:21c1::/32
 2c0f:21c2::/31
 2c0f:21c4::/30
